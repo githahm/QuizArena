@@ -1,0 +1,29 @@
+{
+  "id": "reseaux",
+  "name": "Réseaux informatiques",
+  "description": "Modèle OSI, TCP/IP, adressage, protocoles et ports.",
+  "icon": "⇆",
+  "category": "Informatique",
+  "questions": [
+    {"question": "Combien de couches compte le modèle OSI ?", "choices": ["4", "5", "7", "9"], "answer": 2, "difficulty": 1, "explanation": "Physique, liaison, réseau, transport, session, présentation, application."},
+    {"question": "Quel protocole de transport est orienté connexion ?", "choices": ["UDP", "TCP", "IP", "ICMP"], "answer": 1, "difficulty": 1, "explanation": "TCP établit une connexion et garantit l'ordre et la livraison des données."},
+    {"question": "Quel est le port par défaut de HTTP ?", "choices": ["21", "80", "443", "25"], "answer": 1, "difficulty": 1, "explanation": "80 pour HTTP, 443 pour HTTPS."},
+    {"question": "Quel est le port par défaut de HTTPS ?", "choices": ["8080", "22", "443", "110"], "answer": 2, "difficulty": 1, "explanation": "HTTPS = HTTP sur TLS, port 443."},
+    {"question": "Quelle est la taille d'une adresse IPv4 ?", "choices": ["32 bits", "48 bits", "64 bits", "128 bits"], "answer": 0, "difficulty": 1, "explanation": "4 octets, notés en décimal pointé (ex. 192.168.1.1)."},
+    {"question": "Quelle est la taille d'une adresse IPv6 ?", "choices": ["32 bits", "64 bits", "128 bits", "256 bits"], "answer": 2, "difficulty": 2, "explanation": "128 bits, notés en hexadécimal par groupes de 16 bits."},
+    {"question": "Quel est le rôle du DNS ?", "choices": ["Attribuer des adresses IP", "Traduire des noms de domaine en adresses IP", "Chiffrer les échanges", "Router les paquets"], "answer": 1, "difficulty": 1, "explanation": "Le DNS résout par exemple www.exemple.com en adresse IP."},
+    {"question": "Quel protocole attribue automatiquement une adresse IP à une machine ?", "choices": ["DNS", "ARP", "DHCP", "FTP"], "answer": 2, "difficulty": 1, "explanation": "DHCP fournit adresse IP, masque, passerelle et serveurs DNS."},
+    {"question": "À quoi sert le protocole ARP ?", "choices": ["Trouver l'adresse MAC associée à une adresse IP", "Trouver l'IP associée à un nom", "Tester la connectivité", "Transférer des fichiers"], "answer": 0, "difficulty": 2, "explanation": "ARP fait le lien entre la couche réseau (IP) et la couche liaison (MAC) sur un réseau local."},
+    {"question": "Quel protocole la commande ping utilise-t-elle ?", "choices": ["TCP", "UDP", "ICMP", "HTTP"], "answer": 2, "difficulty": 2, "explanation": "ping envoie des messages ICMP Echo Request et attend des Echo Reply."},
+    {"question": "Combien d'adresses d'hôtes sont utilisables dans un réseau /24 ?", "choices": ["256", "255", "254", "252"], "answer": 2, "difficulty": 2, "explanation": "2^8 = 256 adresses, moins l'adresse réseau et l'adresse de diffusion."},
+    {"question": "Quel masque correspond à /16 ?", "choices": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"], "answer": 1, "difficulty": 1, "explanation": "16 bits à 1 : les deux premiers octets valent 255."},
+    {"question": "Laquelle de ces adresses est une adresse privée ?", "choices": ["8.8.8.8", "172.32.0.1", "192.168.1.10", "11.0.0.1"], "answer": 2, "difficulty": 2, "explanation": "Plages privées : 10.0.0.0/8, 172.16.0.0/12 (172.16 à 172.31) et 192.168.0.0/16."},
+    {"question": "Quel équipement fonctionne à la couche 3 (réseau) ?", "choices": ["Concentrateur (hub)", "Commutateur (switch)", "Routeur", "Répéteur"], "answer": 2, "difficulty": 1, "explanation": "Le routeur achemine les paquets IP entre réseaux différents."},
+    {"question": "Quelle est la taille d'une adresse MAC ?", "choices": ["32 bits", "48 bits", "64 bits", "128 bits"], "answer": 1, "difficulty": 2, "explanation": "6 octets, souvent notés en hexadécimal (ex. 00:1A:2B:3C:4D:5E)."},
+    {"question": "Quelle séquence établit une connexion TCP ?", "choices": ["SYN, SYN-ACK, ACK", "ACK, SYN, FIN", "HELLO, WELCOME, OK", "SYN, FIN, RST"], "answer": 0, "difficulty": 2, "explanation": "C'est la poignée de main en trois temps (three-way handshake)."},
+    {"question": "Quel est le port par défaut de SSH ?", "choices": ["21", "22", "23", "25"], "answer": 1, "difficulty": 1, "explanation": "21 FTP, 22 SSH, 23 Telnet, 25 SMTP."},
+    {"question": "Quel protocole sert à envoyer des e-mails ?", "choices": ["POP3", "IMAP", "SMTP", "SNMP"], "answer": 2, "difficulty": 1, "explanation": "SMTP envoie ; POP3 et IMAP servent à récupérer les messages."},
+    {"question": "Quelle est la caractéristique principale d'UDP ?", "choices": ["Il garantit l'ordre des messages", "Il est sans connexion et sans garantie de livraison", "Il chiffre les données", "Il retransmet les paquets perdus"], "answer": 1, "difficulty": 1, "explanation": "UDP est léger et rapide : idéal pour les sondes, la voix ou la vidéo en direct."},
+    {"question": "À quoi correspond l'adresse 127.0.0.1 ?", "choices": ["La passerelle par défaut", "L'adresse de bouclage (localhost)", "L'adresse de diffusion", "Un serveur DNS public"], "answer": 1, "difficulty": 1, "explanation": "Le trafic vers 127.0.0.1 ne quitte pas la machine."}
+  ]
+}

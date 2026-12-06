@@ -1,0 +1,29 @@
+{
+  "id": "geographie",
+  "name": "Géographie du monde",
+  "description": "Capitales, fleuves, montagnes et pays.",
+  "icon": "✈",
+  "category": "Culture générale",
+  "questions": [
+    {"question": "Quelle est la capitale de l'Australie ?", "choices": ["Sydney", "Melbourne", "Canberra", "Perth"], "answer": 2, "difficulty": 2, "explanation": "Canberra a été construite comme compromis entre Sydney et Melbourne."},
+    {"question": "Quel est le plus long fleuve d'Afrique ?", "choices": ["Le Congo", "Le Nil", "Le Niger", "Le Zambèze"], "answer": 1, "difficulty": 1, "explanation": "Le Nil mesure environ 6 650 km."},
+    {"question": "Quel est le plus grand océan ?", "choices": ["Atlantique", "Indien", "Pacifique", "Arctique"], "answer": 2, "difficulty": 1, "explanation": "Le Pacifique couvre environ un tiers de la surface du globe."},
+    {"question": "Quelle est la capitale du Canada ?", "choices": ["Toronto", "Ottawa", "Montréal", "Vancouver"], "answer": 1, "difficulty": 1, "explanation": "Ottawa est située en Ontario, à la frontière du Québec."},
+    {"question": "Quel est le pays le plus peuplé du monde depuis 2023 ?", "choices": ["Chine", "Inde", "États-Unis", "Indonésie"], "answer": 1, "difficulty": 2, "explanation": "L'Inde a dépassé la Chine en 2023 selon les estimations de l'ONU."},
+    {"question": "Quel est le plus haut sommet du monde ?", "choices": ["Le K2", "L'Everest", "Le Kilimandjaro", "Le mont Blanc"], "answer": 1, "difficulty": 1, "explanation": "L'Everest culmine à environ 8 849 m."},
+    {"question": "Quel est le plus grand désert chaud du monde ?", "choices": ["Le Gobi", "Le Sahara", "Le Kalahari", "L'Atacama"], "answer": 1, "difficulty": 1, "explanation": "Le Sahara s'étend sur plus de 9 millions de km²."},
+    {"question": "Quelle est la capitale du Japon ?", "choices": ["Kyoto", "Osaka", "Tokyo", "Hiroshima"], "answer": 2, "difficulty": 1, "explanation": "Kyoto a été la capitale impériale pendant plus de mille ans, avant Tokyo."},
+    {"question": "Quel est le plus grand pays du monde par sa superficie ?", "choices": ["Canada", "Chine", "Russie", "États-Unis"], "answer": 2, "difficulty": 1, "explanation": "La Russie fait plus de 17 millions de km²."},
+    {"question": "Quelle est la capitale du Brésil ?", "choices": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"], "answer": 2, "difficulty": 2, "explanation": "Brasília a remplacé Rio de Janeiro en 1960."},
+    {"question": "Quel détroit sépare l'Europe de l'Afrique ?", "choices": ["Le Bosphore", "Le détroit de Gibraltar", "Le détroit d'Ormuz", "Le détroit de Magellan"], "answer": 1, "difficulty": 1, "explanation": "Il ne fait qu'environ 14 km à son point le plus étroit."},
+    {"question": "Quel est le plus grand pays d'Afrique par sa superficie ?", "choices": ["L'Algérie", "La RD Congo", "Le Soudan", "La Libye"], "answer": 0, "difficulty": 2, "explanation": "L'Algérie est en tête depuis la partition du Soudan en 2011."},
+    {"question": "Quel fleuve traverse Paris ?", "choices": ["La Loire", "Le Rhône", "La Seine", "La Garonne"], "answer": 2, "difficulty": 1, "explanation": "La Seine se jette dans la Manche, au Havre."},
+    {"question": "Quelle est la capitale de la Turquie ?", "choices": ["Istanbul", "Ankara", "Izmir", "Antalya"], "answer": 1, "difficulty": 2, "explanation": "Istanbul est la plus grande ville, mais Ankara est la capitale depuis 1923."},
+    {"question": "Quel est le plus petit pays du monde ?", "choices": ["Monaco", "Le Vatican", "Saint-Marin", "Malte"], "answer": 1, "difficulty": 1, "explanation": "Le Vatican fait environ 0,44 km²."},
+    {"question": "Dans quel pays se trouve le Kilimandjaro ?", "choices": ["Le Kenya", "La Tanzanie", "L'Ouganda", "L'Éthiopie"], "answer": 1, "difficulty": 2, "explanation": "C'est le point culminant de l'Afrique (environ 5 895 m)."},
+    {"question": "Quelle est la capitale du Maroc ?", "choices": ["Casablanca", "Rabat", "Marrakech", "Fès"], "answer": 1, "difficulty": 1, "explanation": "Casablanca est la plus grande ville, Rabat la capitale."},
+    {"question": "Dans quel océan se jette l'Amazone ?", "choices": ["Pacifique", "Atlantique", "Indien", "Arctique"], "answer": 1, "difficulty": 2, "explanation": "Elle prend sa source dans les Andes et traverse le Brésil jusqu'à l'Atlantique."},
+    {"question": "Quelle chaîne de montagnes marque traditionnellement la limite entre l'Europe et l'Asie ?", "choices": ["Les Alpes", "L'Oural", "Les Carpates", "Les Andes"], "answer": 1, "difficulty": 2, "explanation": "L'Oural traverse la Russie du nord au sud."},
+    {"question": "Quel pays a la forme d'une botte ?", "choices": ["La Grèce", "L'Italie", "L'Espagne", "Le Portugal"], "answer": 1, "difficulty": 1, "explanation": "La Sicile se trouve au bout de la botte."}
+  ]
+}

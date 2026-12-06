@@ -1,0 +1,29 @@
+{
+  "id": "sport",
+  "name": "Sport",
+  "description": "Football, tennis, athlétisme, JO et champions tunisiens.",
+  "icon": "⚽",
+  "category": "Culture générale",
+  "questions": [
+    {"question": "Combien de joueurs compte une équipe de football sur le terrain ?", "choices": ["9", "10", "11", "12"], "answer": 2, "difficulty": 1, "explanation": "Dix joueurs de champ et un gardien."},
+    {"question": "Quel pays a remporté la Coupe du monde de football 2022 ?", "choices": ["La France", "L'Argentine", "Le Brésil", "La Croatie"], "answer": 1, "difficulty": 1, "explanation": "Victoire face à la France aux tirs au but en finale."},
+    {"question": "Quel pays a organisé la Coupe du monde de football 2022 ?", "choices": ["Le Qatar", "La Russie", "Le Brésil", "Les Émirats arabes unis"], "answer": 0, "difficulty": 1, "explanation": "Première Coupe du monde organisée dans un pays arabe."},
+    {"question": "Quelle est la durée réglementaire d'un match de football ?", "choices": ["80 minutes", "90 minutes", "100 minutes", "120 minutes"], "answer": 1, "difficulty": 1, "explanation": "Deux mi-temps de 45 minutes, plus le temps additionnel."},
+    {"question": "Quel sport pratique Ons Jabeur ?", "choices": ["Le tennis", "Le handball", "L'athlétisme", "La natation"], "answer": 0, "difficulty": 1, "explanation": "Elle a atteint plusieurs finales de Grand Chelem, dont Wimbledon."},
+    {"question": "Dans quelle discipline Ahmed Hafnaoui a-t-il été champion olympique à Tokyo ?", "choices": ["Natation (400 m nage libre)", "Athlétisme (800 m)", "Boxe", "Escrime"], "answer": 0, "difficulty": 2, "explanation": "Il a remporté l'or à 18 ans aux JO de Tokyo (2021)."},
+    {"question": "Dans quel sport Mohamed Gammoudi a-t-il été champion olympique en 1968 ?", "choices": ["L'athlétisme (course de fond)", "Le football", "Le judo", "Le tennis"], "answer": 0, "difficulty": 3, "explanation": "Médaille d'or du 5 000 m aux JO de Mexico."},
+    {"question": "Quelle ville a accueilli les Jeux olympiques d'été 2024 ?", "choices": ["Los Angeles", "Paris", "Tokyo", "Londres"], "answer": 1, "difficulty": 1, "explanation": "Los Angeles accueillera ceux de 2028."},
+    {"question": "Combien d'anneaux compte le drapeau olympique ?", "choices": ["4", "5", "6", "7"], "answer": 1, "difficulty": 1, "explanation": "Les cinq anneaux symbolisent l'union des continents."},
+    {"question": "Combien de joueurs compte une équipe de basket-ball sur le terrain ?", "choices": ["5", "6", "7", "11"], "answer": 0, "difficulty": 1, "explanation": "Cinq joueurs par équipe sur le terrain."},
+    {"question": "Quel tournoi du Grand Chelem se joue sur terre battue ?", "choices": ["Wimbledon", "Roland-Garros", "L'US Open", "L'Open d'Australie"], "answer": 1, "difficulty": 1, "explanation": "Wimbledon se joue sur gazon, les Opens américain et australien sur dur."},
+    {"question": "Quelle est la distance d'un marathon ?", "choices": ["40 km", "42,195 km", "45 km", "21,1 km"], "answer": 1, "difficulty": 2, "explanation": "21,1 km correspond au semi-marathon."},
+    {"question": "Quel pays a remporté le plus de Coupes du monde de football ?", "choices": ["L'Allemagne", "L'Italie", "Le Brésil", "L'Argentine"], "answer": 2, "difficulty": 1, "explanation": "Le Brésil compte cinq titres."},
+    {"question": "Quel est le sport du Tour de France ?", "choices": ["La course à pied", "Le cyclisme", "La voile", "L'automobile"], "answer": 1, "difficulty": 1, "explanation": "Course cycliste par étapes créée en 1903."},
+    {"question": "Combien de joueurs compte une équipe de handball sur le terrain ?", "choices": ["5", "6", "7", "8"], "answer": 2, "difficulty": 2, "explanation": "Six joueurs de champ et un gardien."},
+    {"question": "Quel est le record du monde du 100 m d'Usain Bolt ?", "choices": ["9,58 s", "9,69 s", "9,72 s", "9,81 s"], "answer": 0, "difficulty": 3, "explanation": "Établi à Berlin en 2009."},
+    {"question": "Comment surnomme-t-on l'équipe de Tunisie de football ?", "choices": ["Les Aigles de Carthage", "Les Lions de l'Atlas", "Les Pharaons", "Les Fennecs"], "answer": 0, "difficulty": 1, "explanation": "Lions de l'Atlas : Maroc ; Pharaons : Égypte ; Fennecs : Algérie."},
+    {"question": "Quel club est surnommé « Taraji » ?", "choices": ["L'Espérance sportive de Tunis", "Le Club africain", "L'Étoile du Sahel", "Le CS Sfaxien"], "answer": 0, "difficulty": 2, "explanation": "Taraji signifie « espérance » en arabe."},
+    {"question": "Dans quelle ville est basé le Club sportif sfaxien ?", "choices": ["Tunis", "Sousse", "Sfax", "Bizerte"], "answer": 2, "difficulty": 1, "explanation": "Le CSS joue au stade Taïeb-Mhiri."},
+    {"question": "Dans quel sport parle-t-on de hors-jeu, de corner et de penalty ?", "choices": ["Le football", "Le tennis", "Le basket-ball", "La natation"], "answer": 0, "difficulty": 1, "explanation": "Le penalty est tiré à 11 mètres du but."}
+  ]
+}

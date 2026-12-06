@@ -1,0 +1,29 @@
+{
+  "id": "tunisie",
+  "name": "Tunisie",
+  "description": "Histoire, géographie, patrimoine et culture tunisienne.",
+  "icon": "☀",
+  "category": "Culture générale",
+  "questions": [
+    {"question": "Quelle est la capitale de la Tunisie ?", "choices": ["Sfax", "Tunis", "Sousse", "Kairouan"], "answer": 1, "difficulty": 1, "explanation": "Tunis est aussi la plus grande ville du pays."},
+    {"question": "Quelle est la date de l'indépendance de la Tunisie ?", "choices": ["20 mars 1956", "25 juillet 1957", "14 janvier 2011", "1er juin 1959"], "answer": 0, "difficulty": 1, "explanation": "Le 20 mars est la fête de l'indépendance."},
+    {"question": "Quand la République tunisienne a-t-elle été proclamée ?", "choices": ["20 mars 1956", "25 juillet 1957", "7 novembre 1987", "1er juin 1955"], "answer": 1, "difficulty": 2, "explanation": "Le 25 juillet 1957, mettant fin à la monarchie beylicale."},
+    {"question": "Qui fut le premier président de la République tunisienne ?", "choices": ["Habib Bourguiba", "Zine el-Abidine Ben Ali", "Moncef Bey", "Farhat Hached"], "answer": 0, "difficulty": 1, "explanation": "Il a présidé le pays de 1957 à 1987."},
+    {"question": "Quelle est la monnaie de la Tunisie ?", "choices": ["Le dirham", "Le dinar tunisien", "La livre", "Le franc"], "answer": 1, "difficulty": 1, "explanation": "Le dinar est divisé en 1 000 millimes."},
+    {"question": "Dans quelle ville se trouve le célèbre amphithéâtre romain inscrit à l'UNESCO ?", "choices": ["El Jem", "Dougga", "Bizerte", "Tozeur"], "answer": 0, "difficulty": 2, "explanation": "L'amphithéâtre d'El Jem est l'un des plus grands du monde romain."},
+    {"question": "Quel est le plus grand chott (lac salé) de Tunisie ?", "choices": ["Chott el-Jérid", "Chott el-Gharsa", "La sebkha d'Ariana", "Le lac de Bizerte"], "answer": 0, "difficulty": 2, "explanation": "Il s'étend entre Tozeur et Kébili."},
+    {"question": "Quelle est la deuxième ville de Tunisie par sa population ?", "choices": ["Sousse", "Sfax", "Bizerte", "Gabès"], "answer": 1, "difficulty": 1, "explanation": "Sfax est aussi un grand pôle économique et universitaire."},
+    {"question": "Pour quel monument Kairouan est-elle célèbre ?", "choices": ["Sa Grande Mosquée fondée par Oqba ibn Nafi", "Son port pétrolier", "Son amphithéâtre romain", "Sa médina sur pilotis"], "answer": 0, "difficulty": 2, "explanation": "Fondée en 670, elle est l'une des plus anciennes mosquées du Maghreb."},
+    {"question": "Quelle est la plus grande île de Tunisie ?", "choices": ["Djerba", "Kerkennah", "Zembra", "La Galite"], "answer": 0, "difficulty": 1, "explanation": "Djerba se trouve dans le golfe de Gabès."},
+    {"question": "Quel poète a écrit les vers repris dans l'hymne national « Humat al-Hima » ?", "choices": ["Aboul-Qacem Chebbi", "Mahmoud Darwich", "Nizar Qabbani", "Tahar Haddad"], "answer": 0, "difficulty": 2, "explanation": "Les derniers vers viennent de son poème « Iradat al-Hayat » (La volonté de vivre)."},
+    {"question": "Quel parc national tunisien est inscrit au patrimoine mondial pour ses oiseaux migrateurs ?", "choices": ["Ichkeul", "Bou-Hedma", "Chambi", "Zembra"], "answer": 0, "difficulty": 3, "explanation": "Le lac Ichkeul accueille chaque hiver des centaines de milliers d'oiseaux d'eau."},
+    {"question": "Quel est le point culminant de la Tunisie ?", "choices": ["Le jebel Chambi", "Le jebel Zaghouan", "Le jebel Ressas", "Le jebel Boukornine"], "answer": 0, "difficulty": 2, "explanation": "Environ 1 544 m, près de Kasserine."},
+    {"question": "Combien de gouvernorats compte la Tunisie ?", "choices": ["20", "24", "26", "30"], "answer": 1, "difficulty": 2, "explanation": "De Tunis à Tataouine."},
+    {"question": "Qui a reçu le prix Nobel de la paix en 2015 ?", "choices": ["Le Quartet du dialogue national tunisien", "Habib Bourguiba", "L'UGTT seule", "Ons Jabeur"], "answer": 0, "difficulty": 2, "explanation": "Pour sa contribution à la transition démocratique après 2011."},
+    {"question": "Quel plat traditionnel est préparé à base de semoule de blé ?", "choices": ["Le couscous", "La paella", "Le risotto", "La moussaka"], "answer": 0, "difficulty": 1, "explanation": "Le couscous est inscrit au patrimoine immatériel de l'UNESCO (2020)."},
+    {"question": "Quelle ville tunisienne est considérée comme la plus septentrionale d'Afrique ?", "choices": ["Bizerte", "Tunis", "Tabarka", "Nabeul"], "answer": 0, "difficulty": 3, "explanation": "Le cap Blanc (Ras Ben Sakka), près de Bizerte, est le point le plus au nord du continent."},
+    {"question": "Pour quelle cause Tahar Haddad est-il connu ?", "choices": ["Les droits des femmes et des travailleurs", "L'architecture", "La musique malouf", "L'astronomie"], "answer": 0, "difficulty": 2, "explanation": "Auteur de « Notre femme dans la charia et la société » (1930)."},
+    {"question": "En quelle année le Code du statut personnel a-t-il été promulgué ?", "choices": ["1956", "1962", "1970", "1987"], "answer": 0, "difficulty": 2, "explanation": "Le 13 août 1956, aujourd'hui fête nationale de la femme."},
+    {"question": "Quelle musique traditionnelle tunisienne est d'origine andalouse ?", "choices": ["Le malouf", "Le raï", "Le flamenco", "Le gnaoua"], "answer": 0, "difficulty": 2, "explanation": "Le malouf a été préservé notamment par l'institution de la Rachidia, fondée en 1934."}
+  ]
+}

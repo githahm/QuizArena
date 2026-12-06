@@ -1,0 +1,12 @@
+# Broker JMS externe (optionnel).
+# Sans Docker, le serveur démarre automatiquement un broker ActiveMQ embarqué.
+# Avec Docker :  docker compose up -d   puis lancer le serveur normalement :
+# il détecte le broker sur le port 61616 et l'utilise.
+services:
+  activemq:
+    image: apache/activemq-classic:5.18.6
+    container_name: quiz-activemq
+    ports:
+      - "61616:61616"   # OpenWire (JMS)
+      - "8161:8161"     # console web : http://localhost:8161 (admin / admin)
+    restart: unless-stopped

@@ -1,0 +1,29 @@
+{
+  "id": "histoire",
+  "name": "Histoire",
+  "description": "De Carthage au XXIe siècle : dates et grands personnages.",
+  "icon": "⌛",
+  "category": "Culture générale",
+  "questions": [
+    {"question": "En quelle année est tombé le mur de Berlin ?", "choices": ["1985", "1989", "1991", "1993"], "answer": 1, "difficulty": 1, "explanation": "Le 9 novembre 1989 ; l'Allemagne est réunifiée en 1990."},
+    {"question": "Qui a été le premier homme à marcher sur la Lune ?", "choices": ["Youri Gagarine", "Neil Armstrong", "Buzz Aldrin", "John Glenn"], "answer": 1, "difficulty": 1, "explanation": "Mission Apollo 11, juillet 1969. Gagarine a été le premier homme dans l'espace (1961)."},
+    {"question": "En quelle année commence la Révolution française ?", "choices": ["1776", "1789", "1799", "1815"], "answer": 1, "difficulty": 1, "explanation": "La prise de la Bastille a lieu le 14 juillet 1789."},
+    {"question": "En quelle année se termine la Seconde Guerre mondiale ?", "choices": ["1939", "1944", "1945", "1946"], "answer": 2, "difficulty": 1, "explanation": "Le 8 mai 1945 en Europe, le 2 septembre 1945 dans le Pacifique."},
+    {"question": "Qui a fondé Carthage ?", "choices": ["Les Romains", "Les Phéniciens", "Les Grecs", "Les Égyptiens"], "answer": 1, "difficulty": 2, "explanation": "Selon la tradition, des colons venus de Tyr, menés par Élyssa (Didon), vers 814 av. J.-C."},
+    {"question": "Hannibal était un général de :", "choices": ["Rome", "Carthage", "Athènes", "Sparte"], "answer": 1, "difficulty": 1, "explanation": "Célèbre pour avoir traversé les Alpes avec des éléphants pendant la deuxième guerre punique."},
+    {"question": "Qui a développé l'imprimerie à caractères mobiles en Europe ?", "choices": ["Léonard de Vinci", "Gutenberg", "Galilée", "Copernic"], "answer": 1, "difficulty": 1, "explanation": "Johannes Gutenberg, vers 1450 à Mayence."},
+    {"question": "Qui fut le premier empereur romain ?", "choices": ["Jules César", "Auguste", "Néron", "Constantin"], "answer": 1, "difficulty": 2, "explanation": "Jules César fut dictateur mais jamais empereur ; Auguste règne à partir de 27 av. J.-C."},
+    {"question": "En quelle année Christophe Colomb atteint-il l'Amérique ?", "choices": ["1453", "1492", "1515", "1607"], "answer": 1, "difficulty": 1, "explanation": "Il débarque aux Bahamas le 12 octobre 1492."},
+    {"question": "En quelle année Constantinople est-elle prise par les Ottomans ?", "choices": ["1204", "1453", "1492", "1571"], "answer": 1, "difficulty": 2, "explanation": "La prise par Mehmed II marque la fin de l'Empire byzantin."},
+    {"question": "Dans quel pays se trouvent les pyramides de Gizeh ?", "choices": ["Le Soudan", "L'Égypte", "Le Mexique", "Le Pérou"], "answer": 1, "difficulty": 1, "explanation": "La pyramide de Khéops est la seule des sept merveilles du monde antique encore debout."},
+    {"question": "Dans quelle ville est né Ibn Khaldoun, auteur de la Muqaddima ?", "choices": ["Tunis", "Fès", "Le Caire", "Grenade"], "answer": 0, "difficulty": 2, "explanation": "Né à Tunis en 1332, il est considéré comme un précurseur de la sociologie."},
+    {"question": "En quelle année commence la Première Guerre mondiale ?", "choices": ["1912", "1914", "1916", "1918"], "answer": 1, "difficulty": 1, "explanation": "Elle dure de 1914 à 1918."},
+    {"question": "En quelle année a lieu la bataille de Waterloo ?", "choices": ["1805", "1812", "1815", "1821"], "answer": 2, "difficulty": 2, "explanation": "Défaite définitive de Napoléon Ier, le 18 juin 1815."},
+    {"question": "Quelle organisation est créée en 1945 ?", "choices": ["La SDN", "L'ONU", "L'OTAN", "L'Union européenne"], "answer": 1, "difficulty": 2, "explanation": "La SDN date de 1919, l'OTAN de 1949."},
+    {"question": "En quelle année Nelson Mandela devient-il président de l'Afrique du Sud ?", "choices": ["1986", "1990", "1994", "1999"], "answer": 2, "difficulty": 2, "explanation": "Libéré en 1990, il est élu lors des premières élections multiraciales de 1994."},
+    {"question": "Quels pays s'opposent pendant la guerre froide ?", "choices": ["Les États-Unis et l'URSS", "La France et l'Allemagne", "La Chine et le Japon", "Le Royaume-Uni et l'Espagne"], "answer": 0, "difficulty": 1, "explanation": "De 1947 environ à la dissolution de l'URSS en 1991."},
+    {"question": "Quelle civilisation a construit le Machu Picchu ?", "choices": ["Les Aztèques", "Les Mayas", "Les Incas", "Les Olmèques"], "answer": 2, "difficulty": 2, "explanation": "Site inca du XVe siècle, au Pérou."},
+    {"question": "En quelle année ont eu lieu les attentats du 11 septembre aux États-Unis ?", "choices": ["1999", "2001", "2003", "2005"], "answer": 1, "difficulty": 1, "explanation": "Le 11 septembre 2001."},
+    {"question": "Quel pays a accordé le premier le droit de vote aux femmes au niveau national ?", "choices": ["La Nouvelle-Zélande", "La France", "Les États-Unis", "Le Royaume-Uni"], "answer": 0, "difficulty": 3, "explanation": "La Nouvelle-Zélande, en 1893."}
+  ]
+}

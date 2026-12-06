@@ -1,0 +1,29 @@
+{
+  "id": "bdd",
+  "name": "Bases de données",
+  "description": "SQL, modèle relationnel, transactions et normalisation.",
+  "icon": "▤",
+  "category": "Informatique",
+  "questions": [
+    {"question": "Que signifie SQL ?", "choices": ["Simple Query Logic", "Structured Query Language", "Sequential Query Language", "Standard Question Language"], "answer": 1, "difficulty": 1, "explanation": "Langage normalisé pour interroger et manipuler les bases relationnelles."},
+    {"question": "Quelle commande lit des données ?", "choices": ["INSERT", "UPDATE", "SELECT", "GRANT"], "answer": 2, "difficulty": 1, "explanation": "SELECT fait partie du LMD (langage de manipulation de données)."},
+    {"question": "Qu'est-ce qu'une clé primaire ?", "choices": ["Une colonne qui peut contenir NULL", "Un identifiant unique de chaque ligne", "Une colonne toujours de type texte", "Une référence vers une autre table"], "answer": 1, "difficulty": 1, "explanation": "Elle est unique et non nulle."},
+    {"question": "Qu'est-ce qu'une clé étrangère ?", "choices": ["Une colonne qui référence la clé primaire d'une autre table", "Une colonne chiffrée", "Un index obligatoire", "Une colonne calculée"], "answer": 0, "difficulty": 1, "explanation": "Elle garantit l'intégrité référentielle entre tables."},
+    {"question": "Quelle clause filtre les groupes après un GROUP BY ?", "choices": ["WHERE", "ORDER BY", "HAVING", "LIMIT"], "answer": 2, "difficulty": 2, "explanation": "WHERE filtre les lignes avant le regroupement, HAVING filtre les groupes après."},
+    {"question": "Quelle jointure ne garde que les lignes qui correspondent dans les deux tables ?", "choices": ["LEFT JOIN", "INNER JOIN", "FULL OUTER JOIN", "CROSS JOIN"], "answer": 1, "difficulty": 2, "explanation": "LEFT JOIN garde aussi les lignes de gauche sans correspondance."},
+    {"question": "Dans ACID, que signifie le A ?", "choices": ["Accessibilité", "Atomicité", "Authentification", "Agrégation"], "answer": 1, "difficulty": 2, "explanation": "Atomicité, Cohérence, Isolation, Durabilité : une transaction s'exécute entièrement ou pas du tout."},
+    {"question": "Quelle commande valide une transaction ?", "choices": ["SAVE", "COMMIT", "PUSH", "APPLY"], "answer": 1, "difficulty": 1, "explanation": "COMMIT rend les modifications définitives."},
+    {"question": "Quelle commande annule une transaction en cours ?", "choices": ["UNDO", "REVERT", "ROLLBACK", "CANCEL"], "answer": 2, "difficulty": 1, "explanation": "ROLLBACK revient à l'état d'avant la transaction."},
+    {"question": "Quelle fonction compte le nombre de lignes ?", "choices": ["SUM()", "COUNT()", "TOTAL()", "NUM()"], "answer": 1, "difficulty": 1, "explanation": "COUNT(*) compte toutes les lignes, COUNT(col) ignore les NULL."},
+    {"question": "Quelle commande supprime une table, structure comprise ?", "choices": ["DELETE", "TRUNCATE", "DROP TABLE", "REMOVE"], "answer": 2, "difficulty": 2, "explanation": "DELETE et TRUNCATE vident les données mais gardent la table."},
+    {"question": "À quoi sert la normalisation ?", "choices": ["Réduire la redondance et les anomalies de mise à jour", "Accélérer le réseau", "Chiffrer les données", "Créer des sauvegardes"], "answer": 0, "difficulty": 2, "explanation": "Les formes normales (1NF, 2NF, 3NF…) structurent les tables pour éviter les incohérences."},
+    {"question": "Qu'exige la première forme normale (1NF) ?", "choices": ["Aucune clé étrangère", "Une seule table", "Des valeurs atomiques dans chaque colonne", "Un index sur chaque colonne"], "answer": 2, "difficulty": 3, "explanation": "Pas de listes ni de groupes répétés dans une même cellule."},
+    {"question": "À quoi sert un index ?", "choices": ["Accélérer les recherches", "Compresser la base", "Sauvegarder la base", "Gérer les droits d'accès"], "answer": 0, "difficulty": 1, "explanation": "Il accélère les lectures au prix d'écritures un peu plus coûteuses."},
+    {"question": "Quelle API Java permet d'accéder à une base relationnelle ?", "choices": ["JMS", "JNDI", "JDBC", "JAXB"], "answer": 2, "difficulty": 1, "explanation": "Java DataBase Connectivity : Connection, Statement, ResultSet…"},
+    {"question": "Contre quoi un PreparedStatement protège-t-il ?", "choices": ["Les injections SQL", "Les interblocages", "Les coupures réseau", "Les débordements mémoire"], "answer": 0, "difficulty": 2, "explanation": "Les paramètres sont transmis séparément de la requête et ne sont jamais interprétés comme du SQL."},
+    {"question": "Laquelle est une base NoSQL orientée documents ?", "choices": ["MySQL", "PostgreSQL", "MongoDB", "Oracle Database"], "answer": 2, "difficulty": 1, "explanation": "MongoDB stocke des documents au format BSON (proche du JSON)."},
+    {"question": "Que fait ORDER BY ... DESC ?", "choices": ["Tri croissant", "Tri décroissant", "Ordre aléatoire", "Supprime les doublons"], "answer": 1, "difficulty": 1, "explanation": "ASC (par défaut) est croissant, DESC décroissant."},
+    {"question": "Que donne la comparaison NULL = NULL en SQL ?", "choices": ["TRUE", "FALSE", "UNKNOWN (NULL)", "Une erreur"], "answer": 2, "difficulty": 3, "explanation": "Toute comparaison avec NULL est inconnue : il faut utiliser IS NULL."},
+    {"question": "À quoi sert le modèle entité-association ?", "choices": ["À la modélisation conceptuelle des données", "À écrire des requêtes", "À stocker les données sur disque", "À transporter les données sur le réseau"], "answer": 0, "difficulty": 2, "explanation": "Il décrit entités, attributs et associations avant de passer au modèle relationnel."}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sciences",
+  "name": "Sciences",
+  "description": "Physique, chimie, biologie et astronomie.",
+  "icon": "⚛",
+  "category": "Culture générale",
+  "questions": [
+    {"question": "Quel est le symbole chimique de l'or ?", "choices": ["Ag", "Au", "Or", "Go"], "answer": 1, "difficulty": 1, "explanation": "Du latin aurum ; Ag est l'argent."},
+    {"question": "Quelle est la planète la plus proche du Soleil ?", "choices": ["Vénus", "Mercure", "Mars", "La Terre"], "answer": 1, "difficulty": 1, "explanation": "Mercure est aussi la plus petite planète du système solaire."},
+    {"question": "Quelle est la vitesse approximative de la lumière dans le vide ?", "choices": ["300 000 km/s", "30 000 km/s", "3 000 km/s", "1 000 000 km/s"], "answer": 0, "difficulty": 1, "explanation": "Exactement 299 792 458 m/s."},
+    {"question": "Quelle est la formule chimique de l'eau ?", "choices": ["H2O", "CO2", "O2", "H2O2"], "answer": 0, "difficulty": 1, "explanation": "H2O2 est le peroxyde d'hydrogène (eau oxygénée)."},
+    {"question": "Quel est l'os le plus long du corps humain ?", "choices": ["Le tibia", "Le fémur", "L'humérus", "Le radius"], "answer": 1, "difficulty": 2, "explanation": "Le fémur est l'os de la cuisse."},
+    {"question": "Quel gaz est le plus abondant dans l'atmosphère terrestre ?", "choices": ["L'oxygène", "L'azote", "Le dioxyde de carbone", "L'argon"], "answer": 1, "difficulty": 2, "explanation": "Environ 78 % d'azote et 21 % d'oxygène."},
+    {"question": "Quelle est l'unité de la force ?", "choices": ["Le joule", "Le newton", "Le watt", "Le pascal"], "answer": 1, "difficulty": 1, "explanation": "Joule : énergie ; watt : puissance ; pascal : pression."},
+    {"question": "Qui a formulé E = mc² ?", "choices": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Marie Curie"], "answer": 1, "difficulty": 1, "explanation": "Équivalence masse-énergie, relativité restreinte (1905)."},
+    {"question": "Quelle est la plus grande planète du système solaire ?", "choices": ["Saturne", "Jupiter", "Neptune", "Uranus"], "answer": 1, "difficulty": 1, "explanation": "Jupiter est une géante gazeuse plus de 300 fois plus massive que la Terre."},
+    {"question": "Combien de chromosomes possède une cellule humaine (hors gamètes) ?", "choices": ["23", "44", "46", "48"], "answer": 2, "difficulty": 2, "explanation": "23 paires, soit 46 chromosomes."},
+    {"question": "Quel organite produit l'essentiel de l'énergie de la cellule ?", "choices": ["Le noyau", "La mitochondrie", "Le ribosome", "L'appareil de Golgi"], "answer": 1, "difficulty": 2, "explanation": "La mitochondrie produit l'ATP par la respiration cellulaire."},
+    {"question": "Quel est le pH d'une solution neutre à 25 °C ?", "choices": ["0", "7", "10", "14"], "answer": 1, "difficulty": 1, "explanation": "En dessous de 7 la solution est acide, au-dessus elle est basique."},
+    {"question": "À quelle température l'eau bout-elle au niveau de la mer ?", "choices": ["90 °C", "100 °C", "110 °C", "120 °C"], "answer": 1, "difficulty": 1, "explanation": "En altitude, la pression est plus faible et l'eau bout plus tôt."},
+    {"question": "Dans quelles disciplines Marie Curie a-t-elle reçu le prix Nobel ?", "choices": ["Physique et chimie", "Chimie seulement", "Médecine seulement", "Physique et médecine"], "answer": 0, "difficulty": 2, "explanation": "Physique en 1903, chimie en 1911."},
+    {"question": "Quelle planète est surnommée la planète rouge ?", "choices": ["Vénus", "Mars", "Jupiter", "Mercure"], "answer": 1, "difficulty": 1, "explanation": "Sa couleur vient de l'oxyde de fer présent à sa surface."},
+    {"question": "Combien de cavités compte le cœur humain ?", "choices": ["2", "3", "4", "6"], "answer": 2, "difficulty": 1, "explanation": "Deux oreillettes et deux ventricules."},
+    {"question": "Quelle est l'unité de la résistance électrique ?", "choices": ["Le volt", "L'ampère", "L'ohm", "Le watt"], "answer": 2, "difficulty": 1, "explanation": "Loi d'Ohm : U = R × I."},
+    {"question": "Quelle particule porte une charge électrique négative ?", "choices": ["Le proton", "Le neutron", "L'électron", "Le photon"], "answer": 2, "difficulty": 1, "explanation": "Le proton est positif, le neutron et le photon sont neutres."},
+    {"question": "Combien de bits contient un octet ?", "choices": ["4", "8", "16", "32"], "answer": 1, "difficulty": 1, "explanation": "Un octet peut donc représenter 256 valeurs."},
+    {"question": "Que produit la photosynthèse ?", "choices": ["Du dioxygène et du glucose", "Du CO2 et de l'eau", "De l'azote", "Du méthane"], "answer": 0, "difficulty": 2, "explanation": "Les plantes utilisent la lumière, l'eau et le CO2 pour fabriquer du glucose et libérer du dioxygène."}
+  ]
+}
