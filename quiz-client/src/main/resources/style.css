@@ -1,0 +1,185 @@
+/* QuizArena — thème sombre */
+.root {
+    -bg: #12131a;
+    -surface: #1c1e28;
+    -surface-2: #262935;
+    -border: #343849;
+    -text: #e9eaf0;
+    -muted: #9a9db0;
+    -accent: #7c5cff;
+    -accent-2: #9b82ff;
+    -good: #22c55e;
+    -bad: #ef4444;
+
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: -bg;
+    -fx-text-fill: -text;
+}
+
+.label { -fx-text-fill: -text; }
+.muted { -fx-text-fill: -muted; }
+.error-text { -fx-text-fill: #ff8a8a; }
+
+.app-root, .login-root { -fx-background-color: -bg; }
+
+.login-root {
+    -fx-background-color: radial-gradient(center 50% 30%, radius 70%, #2a2250, -bg);
+}
+
+.card {
+    -fx-background-color: -surface;
+    -fx-background-radius: 16;
+    -fx-border-color: -border;
+    -fx-border-radius: 16;
+    -fx-padding: 32;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 30, 0.2, 0, 8);
+}
+
+.logo { -fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: -accent-2; }
+.logo-small { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: -accent-2; }
+.section-title { -fx-font-size: 15px; -fx-font-weight: bold; }
+
+.top-bar {
+    -fx-background-color: -surface;
+    -fx-padding: 12 20 12 20;
+    -fx-border-color: transparent transparent -border transparent;
+}
+
+.sidebar {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent transparent -border;
+}
+
+/* ---------- contrôles ---------- */
+.button {
+    -fx-background-color: -surface-2;
+    -fx-text-fill: -text;
+    -fx-background-radius: 8;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: derive(-surface-2, 15%); }
+.button:disabled { -fx-opacity: 0.45; }
+.button.primary {
+    -fx-background-color: -accent;
+    -fx-border-color: -accent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button.primary:hover { -fx-background-color: -accent-2; }
+
+.text-field, .spinner .text-field {
+    -fx-background-color: -surface-2;
+    -fx-text-fill: -text;
+    -fx-prompt-text-fill: -muted;
+    -fx-background-radius: 8;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+    -fx-padding: 8;
+}
+.spinner { -fx-background-color: transparent; }
+.spinner .increment-arrow-button, .spinner .decrement-arrow-button { -fx-background-color: -surface-2; }
+.spinner .increment-arrow, .spinner .decrement-arrow { -fx-background-color: -text; }
+
+.list-view, .table-view {
+    -fx-background-color: -surface-2;
+    -fx-control-inner-background: -surface-2;
+    -fx-control-inner-background-alt: derive(-surface-2, 4%);
+    -fx-background-radius: 8;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+}
+.list-cell { -fx-text-fill: -text; -fx-background-color: transparent; -fx-padding: 6 8 6 8; }
+.list-cell:selected { -fx-background-color: derive(-accent, -30%); }
+.table-view .column-header, .table-view .column-header-background, .table-view .filler {
+    -fx-background-color: -surface;
+}
+.table-view .column-header .label { -fx-text-fill: -muted; -fx-font-weight: bold; }
+.table-row-cell { -fx-background-color: -surface-2; -fx-text-fill: -text; }
+.table-row-cell:selected { -fx-background-color: derive(-accent, -30%); }
+.table-cell { -fx-text-fill: -text; }
+
+.scroll-pane, .transparent-scroll, .transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.chat-system { -fx-text-fill: -accent-2; -fx-font-style: italic; }
+
+/* ---------- lobby ---------- */
+.pack-card {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 14;
+    -fx-alignment: top-left;
+}
+.pack-card:hover { -fx-border-color: -accent-2; }
+.pack-card:selected {
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+    -fx-background-color: derive(-accent, -65%);
+}
+.pack-icon { -fx-font-size: 28px; }
+.pack-name { -fx-font-size: 16px; -fx-font-weight: bold; }
+.pack-desc { -fx-text-fill: -muted; -fx-font-size: 12px; }
+
+.room-code {
+    -fx-font-size: 56px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -accent-2;
+    -fx-font-family: "Consolas", monospace;
+}
+
+/* ---------- jeu ---------- */
+.chip {
+    -fx-background-color: derive(-accent, -50%);
+    -fx-background-radius: 20;
+    -fx-padding: 4 12 4 12;
+}
+.timer-bar { -fx-pref-height: 14px; }
+.timer-bar .bar { -fx-background-color: -accent; -fx-background-radius: 7; -fx-background-insets: 0; }
+.timer-bar .track { -fx-background-color: -surface-2; -fx-background-radius: 7; }
+.timer-bar.timer-low .bar { -fx-background-color: -bad; }
+.timer-text { -fx-font-size: 18px; -fx-font-weight: bold; -fx-min-width: 50px; }
+
+.question { -fx-font-size: 24px; -fx-font-weight: bold; }
+
+.answer {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-alignment: center-left;
+    -fx-padding: 18 22 18 22;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 3;
+    -fx-border-color: transparent;
+    -fx-min-height: 90px;
+}
+.answer-0 { -fx-background-color: #6d4bd8; }
+.answer-1 { -fx-background-color: #0e8f86; }
+.answer-2 { -fx-background-color: #c2621a; }
+.answer-3 { -fx-background-color: #b5367a; }
+.answer:hover { -fx-opacity: 0.9; }
+.answer:disabled { -fx-opacity: 0.55; }
+.answer.selected { -fx-border-color: white; -fx-opacity: 1; }
+.answer.removed { -fx-opacity: 0.12; }
+.answer.correct { -fx-background-color: -good; -fx-border-color: white; -fx-opacity: 1; }
+.answer.wrong { -fx-background-color: -bad; -fx-opacity: 1; }
+
+.feedback { -fx-font-size: 17px; -fx-font-weight: bold; }
+.explanation { -fx-text-fill: -muted; -fx-font-size: 14px; }
+.score { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: -accent-2; }
+.streak { -fx-font-size: 16px; -fx-text-fill: #ffb347; }
+.powerup { -fx-font-weight: bold; -fx-border-color: #ffb347; -fx-text-fill: #ffb347; }
+
+/* ---------- résultats ---------- */
+.medal { -fx-font-size: 30px; }
+.podium-block { -fx-background-radius: 10 10 0 0; }
+.podium-0 { -fx-background-color: linear-gradient(#f5c542, #b8892a); }
+.podium-1 { -fx-background-color: linear-gradient(#cfd3dc, #8e93a0); }
+.podium-2 { -fx-background-color: linear-gradient(#d98c4a, #96582a); }
