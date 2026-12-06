@@ -1,0 +1,20 @@
+target/
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+out/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Videos (remises separement, pas sur GitHub)
+demo/*.mp4
