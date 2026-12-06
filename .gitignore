@@ -16,5 +16,5 @@ bin/
 .DS_Store
 Thumbs.db
 
-# Videos (remises separement, pas sur GitHub)
-demo/*.mp4
+# Fichiers locaux (video, scripts)
+/demo/
