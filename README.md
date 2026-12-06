@@ -48,7 +48,7 @@ flowchart LR
         TCP[TcpGameServer<br/>1 thread / client]
         ROOM[GameRoom<br/>boucle de jeu]
         PUB[JmsPublisher]
-        BRK[(Broker ActiveMQ<br/>embarqué ou Docker)]
+        BRK[(Broker ActiveMQ<br/>embarqué)]
     end
     SC -- "RMI :1099 (lookup JNDI)" --> RMI
     GC <-- "TCP :5000 objets sérialisés" --> TCP
@@ -102,12 +102,11 @@ quiz-arena/
 │       ├── broker/       # EmbeddedBroker (ActiveMQ)
 │       ├── data/         # PackRepository (+ resources/packs/*.json)
 │       └── session/      # SessionManager
-├── quiz-client/
-│   └── com.quiz.client
-│       ├── QuizApp       # application JavaFX, navigation, aiguillage des messages
-│       ├── net/          # ServerConnection (RMI), GameConnection (TCP), JmsClient (JMS)
-│       └── ui/           # LoginView, LobbyView, RoomView, GameView, ResultsView, ChatPane
-└── docker-compose.yml    # broker ActiveMQ externe (optionnel)
+└── quiz-client/
+    └── com.quiz.client
+        ├── QuizApp       # application JavaFX, navigation, aiguillage des messages
+        ├── net/          # ServerConnection (RMI), GameConnection (TCP), JmsClient (JMS)
+        └── ui/           # LoginView, LobbyView, RoomView, GameView, ResultsView, ChatPane
 ```
 
 ## Prise en main
@@ -116,7 +115,6 @@ quiz-arena/
 
 - JDK 21 ou plus récent
 - Maven 3.8+ (ou celui intégré à IntelliJ IDEA)
-- Docker (optionnel)
 
 ### Compilation
 
@@ -149,13 +147,6 @@ java -jar quiz-server/target/quiz-server.jar --host=192.168.1.10
 ```
 
 Ports à ouvrir : 1099-1100 (RMI), 5000 (jeu TCP), 61616 (JMS).
-
-**Broker externe avec Docker** (optionnel) :
-
-```bash
-docker compose up -d          # ActiveMQ sur 61616, console web sur http://localhost:8161
-java -jar quiz-server/target/quiz-server.jar   # détecte le broker et l'utilise
-```
 
 ### Options du serveur
 

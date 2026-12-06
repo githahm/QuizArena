@@ -10,8 +10,8 @@ import java.net.Socket;
 
 /**
  * Broker ActiveMQ embarqué dans le serveur, pour pouvoir lancer le projet
- * sans installer de broker. Si un broker écoute déjà sur le port
- * (ex. conteneur Docker), on l'utilise au lieu d'en démarrer un.
+ * sans installer de broker. Si un broker écoute déjà sur le port,
+ * on l'utilise au lieu d'en démarrer un.
  */
 public final class EmbeddedBroker {
 
