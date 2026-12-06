@@ -2,6 +2,8 @@
 
 Mini-projet du module **Développement d'applications réparties** (LSI 3, FSS 2026-2027).
 
+**Réalisé par :** Ahmed Jarboui et Chamseddine Younes
+
 QuizArena est un jeu de quiz multijoueur en temps réel. Un joueur crée une salle, choisit un
 pack de questions, partage le code de la salle, et tous les joueurs répondent en même temps
 aux mêmes questions, avec un chrono. Le classement est mis à jour en direct et la salle a son
